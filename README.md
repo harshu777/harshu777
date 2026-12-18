@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/banner-v2.svg" width="100%" alt="Harshal - DevOps Engineer HUD" />
+  <img src="./assets/git.svg" width="100%" alt="Harshal - DevOps Engineer HUD" />
 </p>
 
 ---
