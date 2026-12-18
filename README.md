@@ -5,7 +5,9 @@
   <img src="https://readme-typing-svg.herokuapp.com/?lines=DevOps+Engineer;Linux+%7C+Docker+%7C+Kubernetes;CI/CD+%7C+Cloud+%7C+Automation;Always+Learning+New+Things&center=true&width=600&height=45">
 </p>
 
-
+<p align="center">
+  <img src="./assets/banner-v2.svg" width="100%" alt="Harshal - DevOps Engineer HUD" />
+</p>
 
 ---
 
